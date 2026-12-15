@@ -9,10 +9,21 @@ export default function App() {
     expectedReturn: 0,
     duration: 0,
   });
+
+  function handleChange(event) {
+    const inputIdentifier = event.target.name;
+    const newValue = Number(event.target.value);
+
+    setUserInput((prevUserInput) => ({
+      ...prevUserInput,
+      [inputIdentifier]: newValue,
+    }));
+  }
+
   return (
     <>
       <Header/>
-      <UserInput/>
+      <UserInput userInput={userInput} onChange={handleChange} />
     </>
   );
 }
