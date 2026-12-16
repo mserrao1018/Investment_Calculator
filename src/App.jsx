@@ -28,7 +28,7 @@ export default function App() {
     <>
       <Header/>
       <UserInput userInput={userInput} onChange={handleChange} />
-      <Results results={results} initialInvestment={userInput.initialInvestment} />
+      {userInput.duration < 1 && userInput.duration !== 0 ? (<p>Invalid duration. Must be greater than or equal to 1.</p>) : (<Results results={results} initialInvestment={userInput.initialInvestment} />)}
     </>
   );
 }
