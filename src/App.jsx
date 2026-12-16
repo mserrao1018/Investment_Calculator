@@ -2,6 +2,7 @@ import { useState } from 'react';
 import Header from './components/Header.jsx';
 import UserInput from './components/UserInput.jsx';
 import { calculateInvestmentResults } from './util/investment.js';
+import Results from './components/Results.jsx';
 
 export default function App() {
   const [userInput, setUserInput] = useState({
@@ -27,6 +28,7 @@ export default function App() {
     <>
       <Header/>
       <UserInput userInput={userInput} onChange={handleChange} />
+      <Results results={results} initialInvestment={userInput.initialInvestment} />
     </>
   );
 }
