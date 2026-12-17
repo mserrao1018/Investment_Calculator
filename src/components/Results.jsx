@@ -17,12 +17,16 @@ export default function Results({results, initialInvestment}){
                 <td>{formatter.format(totalInterest)}</td>
                 <td>{formatter.format(totalAmountInvested)}</td>
                 </tr>
-    )};
+            )
+    };
 
     return(
-        <table id="result"> {/* creates table */}
-            <thead> {/* creates header */}
-                <tr> {/* creates row for header */}
+        <table id="result"> 
+        {/* creates table */}
+            <thead> 
+            {/* creates header */}
+                <tr> 
+                {/* creates row for header */}
                     <th>Year</th>
                     <th>Investment Value</th>
                     <th>Interest (Year)</th> 
